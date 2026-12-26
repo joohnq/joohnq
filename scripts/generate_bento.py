@@ -6,6 +6,7 @@ Edit the copy/layout below, then run from the repo root:
 
 Both SVGs are rewritten in place; README.md picks dark/light via <picture>.
 """
+import re
 import sys
 from pathlib import Path
 
@@ -19,8 +20,7 @@ THEMES = {
         sfx="", dot="#1E232D", tile="#11141B", tileStroke="#262C38", chip="#171C26", chipStroke="#2A3140",
         title="#F8FAFC", body="#94A3B8", muted="#64748B", soft="#CBD5E1", chipText="#E2E8F0", rule="#222834",
         green="#10B981", greenBase="#00A868", violet="#8B5CF6", violetBase="#7F52FF", sky="#38BDF8",
-        glowHero=0.18, glowHero2=0.04, glowSide=0.14, glowKmp=0.14,
-        bigFrom="#FFFFFF", bigTo="#A7F3D0",
+        glowHero=0.18, glowHero2=0.04, glowSide=0.14, glowKmp=0.14, glowBrand=0.10,
         coreFill="#161A26", coreChip="#1D2233", coreChipStroke="#2E354A", node="#161C24", nodeStroke="#273242",
         kmpChip="#1C192E", kmpChipText="#C4B5FD", cmpChip="#0F251E", cmpChipText="#6EE7B7",
         skyChip="#102233", skyChipText="#7DD3FC", pill="#171C26", pillStroke="#2A3140",
@@ -29,8 +29,7 @@ THEMES = {
         sfx="Light", dot="#E5E7EB", tile="#F9FAFB", tileStroke="#E2E8F0", chip="#FFFFFF", chipStroke="#DCE2EA",
         title="#0F172A", body="#475569", muted="#64748B", soft="#334155", chipText="#1E293B", rule="#E2E8F0",
         green="#059669", greenBase="#00A868", violet="#7C3AED", violetBase="#7F52FF", sky="#0284C7",
-        glowHero=0.11, glowHero2=0.02, glowSide=0.09, glowKmp=0.08,
-        bigFrom="#0F172A", bigTo="#047857",
+        glowHero=0.11, glowHero2=0.02, glowSide=0.09, glowKmp=0.08, glowBrand=0.08,
         coreFill="#FFFFFF", coreChip="#F5F3FF", coreChipStroke="#DDD6FE", node="#FFFFFF", nodeStroke="#DCE2EA",
         kmpChip="#F5F3FF", kmpChipText="#6D28D9", cmpChip="#ECFDF5", cmpChipText="#047857",
         skyChip="#F0F9FF", skyChipText="#0369A1", pill="#FFFFFF", pillStroke="#DCE2EA",
@@ -38,6 +37,18 @@ THEMES = {
 }
 
 W, H = 900, 860
+
+LOGO = Path(__file__).resolve().parent / "stone-wordmark.svg"
+
+
+def stone_logo(x, y, height):
+    """Inline the official Stone wordmark (vector) as a nested <svg>; returns (markup, width)."""
+    src = LOGO.read_text(encoding="utf-8")
+    vb = re.search(r'viewBox="([^"]+)"', src).group(1)
+    _, _, vw, vh = map(float, vb.split())
+    inner = src[src.index(">", src.index("<svg")) + 1: src.rindex("</svg>")]
+    w = round(height * vw / vh, 1)
+    return f'<svg x="{x}" y="{y}" width="{w}" height="{height}" viewBox="{vb}">{inner}</svg>', w
 
 
 def esc(s):
@@ -96,10 +107,9 @@ def build(t):
          "<defs>",
          f'<pattern id="dotGrid{s}" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="{t["dot"]}"/></pattern>',
          f'<radialGradient id="heroGlow{s}" cx="90%" cy="12%" r="62%"><stop offset="0%" stop-color="#00A868" stop-opacity="{t["glowHero"]}"/><stop offset="65%" stop-color="#00A868" stop-opacity="{t["glowHero2"]}"/><stop offset="100%" stop-color="#00A868" stop-opacity="0"/></radialGradient>',
-         f'<radialGradient id="sideGlow{s}" cx="85%" cy="18%" r="68%"><stop offset="0%" stop-color="#7F52FF" stop-opacity="{t["glowSide"]}"/><stop offset="100%" stop-color="#7F52FF" stop-opacity="0"/></radialGradient>',
+         f'<radialGradient id="brandGlow{s}" cx="88%" cy="10%" r="70%"><stop offset="0%" stop-color="#00DA00" stop-opacity="{t["glowBrand"]}"/><stop offset="100%" stop-color="#00DA00" stop-opacity="0"/></radialGradient>',
          f'<radialGradient id="aiGlow{s}" cx="88%" cy="0%" r="60%"><stop offset="0%" stop-color="#7F52FF" stop-opacity="{t["glowSide"]}"/><stop offset="100%" stop-color="#7F52FF" stop-opacity="0"/></radialGradient>',
          f'<radialGradient id="kmpGlow{s}" cx="25%" cy="52%" r="55%"><stop offset="0%" stop-color="#7F52FF" stop-opacity="{t["glowKmp"]}"/><stop offset="100%" stop-color="#7F52FF" stop-opacity="0"/></radialGradient>',
-         f'<linearGradient id="bigText{s}" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="{t["bigFrom"]}"/><stop offset="100%" stop-color="{t["bigTo"]}"/></linearGradient>',
          f'<linearGradient id="lineTop{s}" x1="0%" y1="50%" x2="100%" y2="0%"><stop offset="0%" stop-color="{t["violet"]}"/><stop offset="100%" stop-color="{t["green"]}"/></linearGradient>',
          f'<linearGradient id="lineBot{s}" x1="0%" y1="50%" x2="100%" y2="100%"><stop offset="0%" stop-color="{t["violet"]}"/><stop offset="100%" stop-color="{t["sky"]}"/></linearGradient>',
          "</defs>"]
@@ -107,7 +117,7 @@ def build(t):
     # ---------- ROW 1 ----------
     # Hero
     o += ["<!-- HERO -->"] + tile(t, 2, 2, 592, 188, dots=True, glow="heroGlow")
-    pill = "Software Engineer II @ Stone"
+    pill = "Remote  ·  Bahia, Brazil"
     pw = round(len(pill) * 11 * 0.6 + 44)
     o += [f'<rect x="24" y="22" width="{pw}" height="26" rx="13" fill="{t["pill"]}" stroke="{t["pillStroke"]}" stroke-width="1"/>',
           f'<circle cx="38" cy="35" r="6.5" fill="#00A868" fill-opacity="0.22"/>',
@@ -117,17 +127,22 @@ def build(t):
           text(24, 94, "João Henrique", t["title"], 36, SANS, 700, ls=-1.1),
           text(24, 122, "Mobile engineer specializing in Android and Kotlin Multiplatform.", t["body"], 14.5),
           f'<line x1="24" y1="147" x2="568" y2="147" stroke="{t["rule"]}" stroke-width="1"/>',
-          text(24, 170, "Brazil (UTC-3)   ·   Kotlin · KMP · Compose Multiplatform   ·   PT / EN", t["muted"], 11, MONO),
+          text(24, 170, "Kotlin · KMP · Compose Multiplatform   ·   Android & iOS   ·   PT / EN", t["muted"], 11, MONO),
           "</g>"]
 
-    # Featured achievement
-    o += ["<!-- FEATURED: CMP MIGRATION -->"] + tile(t, 608, 2, 290, 188, glow="sideGlow")
-    o += [label(t, 22, 30, "LED  ·  CMP MIGRATION", t["violet"]),
-          text(22, 86, "100%", "url(#bigText%s)" % s, 52, SANS, 800, ls=-2),
-          text(22, 108, "of users moved to Compose Multiplatform", t["body"], 12),
-          text(22, 124, "in the transfers flow. Zero support tickets.", t["body"], 12)]
-    c, _ = chips_row(t, 22, 142, [("2 apps", None), ("Android + iOS", None), ("4+ features", None)], h=24, gap=6, size=10)
-    o += c + ["</g>"]
+    # Current company
+    o += ["<!-- CURRENTLY AT -->"] + tile(t, 608, 2, 290, 188, glow="brandGlow")
+    logo, _ = stone_logo(22, 44, 30)
+    o += [label(t, 22, 30, "CURRENTLY AT", t["green"]),
+          text(268, 30, "Oct 2025 – now", t["muted"], 10.5, MONO, anchor="end"),
+          logo,
+          text(22, 101, "Software Engineer II", t["title"], 16, SANS, 700, ls=-0.2),
+          text(22, 118, "Mobile  ·  Pix & Transfers", t["body"], 12),
+          f'<line x1="22" y1="131" x2="268" y2="131" stroke="{t["rule"]}" stroke-width="1"/>']
+    for x, num, lab in [(22, "10M+", "Ton app users"), (150, "1M+", "Stone app users")]:
+        o += [text(x, 159, num, t["title"], 22, SANS, 800, ls=-0.6),
+              text(x, 176, lab, t["muted"], 11)]
+    o += ["</g>"]
 
     # ---------- ROW 2 ----------
     o += ["<!-- ARCHITECTURE -->"] + tile(t, 2, 204, 516, 204, dots=True, glow="kmpGlow")
@@ -155,9 +170,9 @@ def build(t):
     o += ["<!-- RECENT WORK -->"] + tile(t, 532, 204, 366, 204)
     o += [label(t, 22, 30, "RECENT WORK  ·  STONE", t["green"])]
     items = [
-        (t["green"], "Credit payment option", "Shipped end-to-end in a high-traffic financial flow."),
-        (t["violet"], "Server-Driven UI", "Backend-driven content and layout, no app release."),
-        (t["sky"], "Leaner architecture", "Decoupled KMP navigation, simplified MVI, cut legacy."),
+        (t["green"], "Led the Compose Multiplatform migration", "Transfers flow, 2 apps, 100% of users, zero tickets."),
+        (t["violet"], "Credit payment option", "Shipped end-to-end in a high-traffic financial flow."),
+        (t["sky"], "Server-Driven UI", "Backend-driven content and layout, no app release."),
         (t["muted"], "Production debugging", "~15 critical-flow bugs fixed via Datadog & Amplitude."),
     ]
     for i, (col, head, sub) in enumerate(items):
