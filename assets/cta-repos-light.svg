@@ -1,0 +1,5 @@
+<svg width="154" height="34" viewBox="0 0 154 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="153" height="33" rx="9" fill="#F9FAFB" stroke="#DCE2EA"/>
+  <circle cx="18" cy="17" r="3.5" fill="#0284C7"/>
+  <text x="30" y="21" fill="#0F172A" font-family="'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="500">Repositories ↗</text>
+</svg>

@@ -1,0 +1,209 @@
+<svg width="900" height="860" viewBox="0 0 900 860" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern id="dotGridLight" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#E5E7EB"/></pattern>
+<radialGradient id="heroGlowLight" cx="90%" cy="12%" r="62%"><stop offset="0%" stop-color="#00A868" stop-opacity="0.11"/><stop offset="65%" stop-color="#00A868" stop-opacity="0.02"/><stop offset="100%" stop-color="#00A868" stop-opacity="0"/></radialGradient>
+<radialGradient id="sideGlowLight" cx="85%" cy="18%" r="68%"><stop offset="0%" stop-color="#7F52FF" stop-opacity="0.09"/><stop offset="100%" stop-color="#7F52FF" stop-opacity="0"/></radialGradient>
+<radialGradient id="aiGlowLight" cx="88%" cy="0%" r="60%"><stop offset="0%" stop-color="#7F52FF" stop-opacity="0.09"/><stop offset="100%" stop-color="#7F52FF" stop-opacity="0"/></radialGradient>
+<radialGradient id="kmpGlowLight" cx="25%" cy="52%" r="55%"><stop offset="0%" stop-color="#7F52FF" stop-opacity="0.08"/><stop offset="100%" stop-color="#7F52FF" stop-opacity="0"/></radialGradient>
+<linearGradient id="bigTextLight" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0F172A"/><stop offset="100%" stop-color="#047857"/></linearGradient>
+<linearGradient id="lineTopLight" x1="0%" y1="50%" x2="100%" y2="0%"><stop offset="0%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#059669"/></linearGradient>
+<linearGradient id="lineBotLight" x1="0%" y1="50%" x2="100%" y2="100%"><stop offset="0%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#0284C7"/></linearGradient>
+</defs>
+<!-- HERO -->
+<g transform="translate(2, 2)">
+<rect width="592" height="188" rx="16" fill="#F9FAFB" stroke="#E2E8F0" stroke-width="1"/>
+<rect width="592" height="188" rx="16" fill="url(#dotGridLight)"/>
+<rect width="592" height="188" rx="16" fill="url(#heroGlowLight)"/>
+<rect x="24" y="22" width="229" height="26" rx="13" fill="#FFFFFF" stroke="#DCE2EA" stroke-width="1"/>
+<circle cx="38" cy="35" r="6.5" fill="#00A868" fill-opacity="0.22"/>
+<circle cx="38" cy="35" r="3.5" fill="#059669"/>
+<text x="51" y="39" fill="#334155" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="500">Software Engineer II @ Stone</text>
+<text x="568" y="39" text-anchor="end" fill="#64748B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5">@joohnq</text>
+<text x="24" y="94" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-1.1">João Henrique</text>
+<text x="24" y="122" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5">Mobile engineer specializing in Android and Kotlin Multiplatform.</text>
+<line x1="24" y1="147" x2="568" y2="147" stroke="#E2E8F0" stroke-width="1"/>
+<text x="24" y="170" fill="#64748B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11">Brazil (UTC-3)   ·   Kotlin · KMP · Compose Multiplatform   ·   PT / EN</text>
+</g>
+<!-- FEATURED: CMP MIGRATION -->
+<g transform="translate(608, 2)">
+<rect width="290" height="188" rx="16" fill="#F9FAFB" stroke="#E2E8F0" stroke-width="1"/>
+<rect width="290" height="188" rx="16" fill="url(#sideGlowLight)"/>
+<text x="22" y="30" fill="#7C3AED" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.1">LED  ·  CMP MIGRATION</text>
+<text x="22" y="86" fill="url(#bigTextLight)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-2">100%</text>
+<text x="22" y="108" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12">of users moved to Compose Multiplatform</text>
+<text x="22" y="124" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12">in the transfers flow. Zero support tickets.</text>
+<rect x="22" y="142" width="56" height="24" rx="6" fill="#FFFFFF" stroke="#DCE2EA"/>
+<text x="50.0" y="157.8" text-anchor="middle" fill="#1E293B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10">2 apps</text>
+<rect x="84" y="142" width="98" height="24" rx="6" fill="#FFFFFF" stroke="#DCE2EA"/>
+<text x="133.0" y="157.8" text-anchor="middle" fill="#1E293B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10">Android + iOS</text>
+<rect x="188" y="142" width="86" height="24" rx="6" fill="#FFFFFF" stroke="#DCE2EA"/>
+<text x="231.0" y="157.8" text-anchor="middle" fill="#1E293B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10">4+ features</text>
+</g>
+<!-- ARCHITECTURE -->
+<g transform="translate(2, 204)">
+<rect width="516" height="204" rx="16" fill="#F9FAFB" stroke="#E2E8F0" stroke-width="1"/>
+<rect width="516" height="204" rx="16" fill="url(#dotGridLight)"/>
+<rect width="516" height="204" rx="16" fill="url(#kmpGlowLight)"/>
+<text x="22" y="30" fill="#475569" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.1">WHAT I BUILD WITH  ·  ONE CODEBASE, TWO PLATFORMS</text>
+<rect x="22" y="48" width="222" height="110" rx="12" fill="#FFFFFF" stroke="#7F52FF" stroke-opacity="0.6" stroke-width="1.2"/>
+<circle cx="38" cy="67" r="4" fill="#7C3AED"/>
+<text x="49" y="71" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600">Shared Kotlin · commonMain</text>
+<rect x="34" y="84" width="94" height="26" rx="6" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1"/>
+<text x="81" y="101" text-anchor="middle" fill="#334155" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">Domain</text>
+<rect x="136" y="84" width="96" height="26" rx="6" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1"/>
+<text x="184" y="101" text-anchor="middle" fill="#334155" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">Data</text>
+<rect x="34" y="118" width="94" height="26" rx="6" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1"/>
+<text x="81" y="135" text-anchor="middle" fill="#334155" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">MVI State</text>
+<rect x="136" y="118" width="96" height="26" rx="6" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1"/>
+<text x="184" y="135" text-anchor="middle" fill="#334155" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">Compose UI</text>
+<path d="M 244 103 C 276 103, 276 73, 308 73" stroke="url(#lineTopLight)" stroke-width="1.8" fill="none"/>
+<path d="M 244 103 C 276 103, 276 133, 308 133" stroke="url(#lineBotLight)" stroke-width="1.8" fill="none"/>
+<circle cx="244" cy="103" r="3.5" fill="#7C3AED"/>
+<circle cx="308" cy="73" r="3.5" fill="#059669"/>
+<circle cx="308" cy="133" r="3.5" fill="#0284C7"/>
+<rect x="308" y="48" width="186" height="50" rx="10" fill="#FFFFFF" stroke="#DCE2EA" stroke-width="1"/>
+<rect x="308" y="57" width="3" height="32" rx="1.5" fill="#059669"/>
+<text x="324" y="68" fill="#059669" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600">ANDROID</text>
+<text x="324" y="87" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600">Jetpack Compose</text>
+<rect x="308" y="108" width="186" height="50" rx="10" fill="#FFFFFF" stroke="#DCE2EA" stroke-width="1"/>
+<rect x="308" y="117" width="3" height="32" rx="1.5" fill="#0284C7"/>
+<text x="324" y="128" fill="#0284C7" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600">iOS</text>
+<text x="324" y="147" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600">Compose Multiplatform</text>
+<text x="22" y="185" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12">Logic and UI written once in Kotlin, shipped to Android and iOS.</text>
+</g>
+<!-- RECENT WORK -->
+<g transform="translate(532, 204)">
+<rect width="366" height="204" rx="16" fill="#F9FAFB" stroke="#E2E8F0" stroke-width="1"/>
+<text x="22" y="30" fill="#059669" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.1">RECENT WORK  ·  STONE</text>
+<circle cx="26" cy="54" r="3.5" fill="#059669"/>
+<text x="38" y="58" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600">Credit payment option</text>
+<text x="38" y="74" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5">Shipped end-to-end in a high-traffic financial flow.</text>
+<circle cx="26" cy="90" r="3.5" fill="#7C3AED"/>
+<text x="38" y="94" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600">Server-Driven UI</text>
+<text x="38" y="110" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5">Backend-driven content and layout, no app release.</text>
+<circle cx="26" cy="126" r="3.5" fill="#0284C7"/>
+<text x="38" y="130" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600">Leaner architecture</text>
+<text x="38" y="146" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5">Decoupled KMP navigation, simplified MVI, cut legacy.</text>
+<circle cx="26" cy="162" r="3.5" fill="#64748B"/>
+<text x="38" y="166" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600">Production debugging</text>
+<text x="38" y="182" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5">~15 critical-flow bugs fixed via Datadog &amp; Amplitude.</text>
+</g>
+<!-- HOW I WORK -->
+<g transform="translate(2, 422)">
+<rect width="441" height="226" rx="16" fill="#F9FAFB" stroke="#E2E8F0" stroke-width="1"/>
+<text x="22" y="30" fill="#475569" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.1">HOW I WORK</text>
+<text x="22" y="60" fill="#059669" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">01</text>
+<text x="48" y="60" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600">Clean, modular code</text>
+<text x="48" y="76" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5">Clean Architecture, MVI / MVVM, SOLID, feature modules, DI.</text>
+<text x="22" y="104" fill="#7C3AED" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">02</text>
+<text x="48" y="104" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600">Tested by default</text>
+<text x="48" y="120" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5">Unit, snapshot (Paparazzi) and E2E tests on critical paths.</text>
+<text x="22" y="148" fill="#0284C7" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">03</text>
+<text x="48" y="148" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600">Ship safely</text>
+<text x="48" y="164" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5">Feature flags, progressive rollouts, A/B tests, monitoring.</text>
+<text x="22" y="192" fill="#64748B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">04</text>
+<text x="48" y="192" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600">End-to-end ownership</text>
+<text x="48" y="208" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5">From spec to store: architecture, CI/CD and releases.</text>
+</g>
+<!-- TOOLBELT -->
+<g transform="translate(457, 422)">
+<rect width="441" height="226" rx="16" fill="#F9FAFB" stroke="#E2E8F0" stroke-width="1"/>
+<text x="22" y="30" fill="#475569" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.1">TOOLBELT</text>
+<text x="22" y="62" fill="#64748B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">CORE</text>
+<rect x="70" y="46" width="58" height="24" rx="6" fill="#FFFFFF" stroke="#DCE2EA"/>
+<text x="99.0" y="61.8" text-anchor="middle" fill="#1E293B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">Kotlin</text>
+<rect x="135" y="46" width="39" height="24" rx="6" fill="#F5F3FF" stroke="#7F52FF" stroke-opacity="0.55"/>
+<text x="154.5" y="61.8" text-anchor="middle" fill="#6D28D9" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">KMP</text>
+<rect x="181" y="46" width="83" height="24" rx="6" fill="#FFFFFF" stroke="#DCE2EA"/>
+<text x="222.5" y="61.8" text-anchor="middle" fill="#1E293B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">Coroutines</text>
+<rect x="271" y="46" width="45" height="24" rx="6" fill="#FFFFFF" stroke="#DCE2EA"/>
+<text x="293.5" y="61.8" text-anchor="middle" fill="#1E293B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">Flow</text>
+<rect x="323" y="46" width="77" height="24" rx="6" fill="#FFFFFF" stroke="#DCE2EA"/>
+<text x="361.5" y="61.8" text-anchor="middle" fill="#1E293B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">StateFlow</text>
+<text x="22" y="96" fill="#64748B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">UI</text>
+<rect x="70" y="80" width="152" height="24" rx="6" fill="#F5F3FF" stroke="#7F52FF" stroke-opacity="0.55"/>
+<text x="146.0" y="95.8" text-anchor="middle" fill="#6D28D9" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">Compose Multiplatform</text>
+<rect x="229" y="80" width="114" height="24" rx="6" fill="#ECFDF5" stroke="#00A868" stroke-opacity="0.55"/>
+<text x="286.0" y="95.8" text-anchor="middle" fill="#047857" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">Jetpack Compose</text>
+<rect x="350" y="80" width="45" height="24" rx="6" fill="#FFFFFF" stroke="#DCE2EA"/>
+<text x="372.5" y="95.8" text-anchor="middle" fill="#1E293B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">SDUI</text>
+<text x="22" y="130" fill="#64748B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">LIBS</text>
+<rect x="70" y="114" width="70" height="24" rx="6" fill="#FFFFFF" stroke="#DCE2EA"/>
+<text x="105.0" y="129.8" text-anchor="middle" fill="#1E293B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">Retrofit</text>
+<rect x="147" y="114" width="45" height="24" rx="6" fill="#FFFFFF" stroke="#DCE2EA"/>
+<text x="169.5" y="129.8" text-anchor="middle" fill="#1E293B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">Room</text>
+<rect x="199" y="114" width="83" height="24" rx="6" fill="#FFFFFF" stroke="#DCE2EA"/>
+<text x="240.5" y="129.8" text-anchor="middle" fill="#1E293B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">SQLDelight</text>
+<rect x="289" y="114" width="45" height="24" rx="6" fill="#FFFFFF" stroke="#DCE2EA"/>
+<text x="311.5" y="129.8" text-anchor="middle" fill="#1E293B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">Koin</text>
+<rect x="341" y="114" width="45" height="24" rx="6" fill="#FFFFFF" stroke="#DCE2EA"/>
+<text x="363.5" y="129.8" text-anchor="middle" fill="#1E293B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">Hilt</text>
+<text x="22" y="164" fill="#64748B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">TEST</text>
+<rect x="70" y="148" width="52" height="24" rx="6" fill="#FFFFFF" stroke="#DCE2EA"/>
+<text x="96.0" y="163.8" text-anchor="middle" fill="#1E293B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">JUnit</text>
+<rect x="129" y="148" width="52" height="24" rx="6" fill="#FFFFFF" stroke="#DCE2EA"/>
+<text x="155.0" y="163.8" text-anchor="middle" fill="#1E293B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">MockK</text>
+<rect x="188" y="148" width="77" height="24" rx="6" fill="#FFFFFF" stroke="#DCE2EA"/>
+<text x="226.5" y="163.8" text-anchor="middle" fill="#1E293B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">Paparazzi</text>
+<rect x="272" y="148" width="70" height="24" rx="6" fill="#FFFFFF" stroke="#DCE2EA"/>
+<text x="307.0" y="163.8" text-anchor="middle" fill="#1E293B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">Espresso</text>
+<text x="22" y="198" fill="#64748B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">OPS</text>
+<rect x="70" y="182" width="64" height="24" rx="6" fill="#FFFFFF" stroke="#DCE2EA"/>
+<text x="102.0" y="197.8" text-anchor="middle" fill="#1E293B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">Datadog</text>
+<rect x="141" y="182" width="77" height="24" rx="6" fill="#FFFFFF" stroke="#DCE2EA"/>
+<text x="179.5" y="197.8" text-anchor="middle" fill="#1E293B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">Amplitude</text>
+<rect x="225" y="182" width="70" height="24" rx="6" fill="#FFFFFF" stroke="#DCE2EA"/>
+<text x="260.0" y="197.8" text-anchor="middle" fill="#1E293B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">Firebase</text>
+<rect x="302" y="182" width="58" height="24" rx="6" fill="#FFFFFF" stroke="#DCE2EA"/>
+<text x="331.0" y="197.8" text-anchor="middle" fill="#1E293B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">Gradle</text>
+<rect x="367" y="182" width="52" height="24" rx="6" fill="#FFFFFF" stroke="#DCE2EA"/>
+<text x="393.0" y="197.8" text-anchor="middle" fill="#1E293B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">CI/CD</text>
+</g>
+<!-- HOW I WORK WITH AI -->
+<g transform="translate(2, 662)">
+<rect width="896" height="196" rx="16" fill="#F9FAFB" stroke="#E2E8F0" stroke-width="1"/>
+<rect width="896" height="196" rx="16" fill="url(#dotGridLight)"/>
+<rect width="896" height="196" rx="16" fill="url(#aiGlowLight)"/>
+<text x="22" y="30" fill="#7C3AED" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.1">HOW I WORK WITH AI  ·  SPEC-DRIVEN, AGENT-ASSISTED</text>
+<text x="874" y="30" text-anchor="end" fill="#64748B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="500">Claude Code  ·  Orca</text>
+<rect x="22" y="48" width="156" height="100" rx="12" fill="#FFFFFF" stroke="#DCE2EA" stroke-width="1"/>
+<text x="36" y="71" fill="#64748B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600">01</text>
+<text x="56" y="71" fill="#059669" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">/grill-me</text>
+<text x="36" y="95" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600">Discovery</text>
+<text x="36" y="115" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11">An agent grills me on</text>
+<text x="36" y="131" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11">edge cases and scope.</text>
+<line x1="181" y1="98.0" x2="190" y2="98.0" stroke="#64748B" stroke-width="1.4"/>
+<polygon points="189,94.5 194,98.0 189,101.5" fill="#64748B"/>
+<rect x="196" y="48" width="156" height="100" rx="12" fill="#FFFFFF" stroke="#DCE2EA" stroke-width="1"/>
+<text x="210" y="71" fill="#64748B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600">02</text>
+<text x="230" y="71" fill="#059669" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">/prd</text>
+<text x="210" y="95" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600">Requirements</text>
+<text x="210" y="115" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11">MoSCoW scope and</text>
+<text x="210" y="131" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11">acceptance criteria.</text>
+<line x1="355" y1="98.0" x2="364" y2="98.0" stroke="#64748B" stroke-width="1.4"/>
+<polygon points="363,94.5 368,98.0 363,101.5" fill="#64748B"/>
+<rect x="370" y="48" width="156" height="100" rx="12" fill="#FFFFFF" stroke="#DCE2EA" stroke-width="1"/>
+<text x="384" y="71" fill="#64748B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600">03</text>
+<text x="404" y="71" fill="#0284C7" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">/sdd</text>
+<text x="384" y="95" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600">Design</text>
+<text x="384" y="115" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11">Architecture, contracts,</text>
+<text x="384" y="131" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11">state and error paths.</text>
+<line x1="529" y1="98.0" x2="538" y2="98.0" stroke="#64748B" stroke-width="1.4"/>
+<polygon points="537,94.5 542,98.0 537,101.5" fill="#64748B"/>
+<rect x="544" y="48" width="156" height="100" rx="12" fill="#FFFFFF" stroke="#DCE2EA" stroke-width="1"/>
+<text x="558" y="71" fill="#64748B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600">04</text>
+<text x="578" y="71" fill="#0284C7" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">/sprint</text>
+<text x="558" y="95" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600">Breakdown</text>
+<text x="558" y="115" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11">Atomic tasks with a</text>
+<text x="558" y="131" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11">clear Definition of Done.</text>
+<line x1="703" y1="98.0" x2="712" y2="98.0" stroke="#64748B" stroke-width="1.4"/>
+<polygon points="711,94.5 716,98.0 711,101.5" fill="#64748B"/>
+<rect x="718" y="48" width="156" height="100" rx="12" fill="#F5F3FF" stroke="#7F52FF" stroke-opacity="0.6" stroke-width="1.2"/>
+<text x="732" y="71" fill="#64748B" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600">05</text>
+<text x="752" y="71" fill="#7C3AED" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">/orchestration</text>
+<text x="732" y="95" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600">Build &amp; review</text>
+<text x="732" y="115" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11">Parallel agents in</text>
+<text x="732" y="131" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11">isolated worktrees.</text>
+<text x="22" y="177" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12">A pipeline of Claude Code skills I wrote myself. At Stone: AI in an internal team tool, plus AI-assisted specs, refinements and docs.</text>
+</g>
+</svg>
