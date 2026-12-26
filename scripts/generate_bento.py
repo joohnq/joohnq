@@ -5,12 +5,17 @@ Edit the copy/layout below, then run from the repo root:
     python3 scripts/generate_bento.py
 
 Both SVGs are rewritten in place; README.md picks dark/light via <picture>.
+The README image URLs get a ?v=<content hash> so GitHub/browser caches never
+serve a stale bento after a change.
 """
+import hashlib
 import re
 import sys
 from pathlib import Path
 
-OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent / "assets"
+ROOT = Path(__file__).resolve().parent.parent
+OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "assets"
+README = ROOT / "README.md"
 
 MONO = "'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace"
 SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
@@ -250,6 +255,14 @@ def build(t):
     return "\n".join(o) + "\n"
 
 
+readme = README.read_text(encoding="utf-8") if OUT == ROOT / "assets" and README.exists() else None
 for name, theme in THEMES.items():
-    (OUT / f"bento-{name}.svg").write_text(build(theme), encoding="utf-8")
+    svg = build(theme)
+    (OUT / f"bento-{name}.svg").write_text(svg, encoding="utf-8")
     print("wrote", OUT / f"bento-{name}.svg")
+    if readme is not None:
+        v = hashlib.sha1(svg.encode("utf-8")).hexdigest()[:8]
+        readme = re.sub(rf"(assets/bento-{name}\.svg)(\?v=[0-9a-f]+)?", rf"\g<1>?v={v}", readme)
+if readme is not None and readme != README.read_text(encoding="utf-8"):
+    README.write_text(readme, encoding="utf-8")
+    print("updated image versions in", README)

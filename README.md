@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/bento-light.svg" />
-    <img alt="João Henrique — Mobile Software Engineer II at Stone · Android, Kotlin Multiplatform & Compose Multiplatform" src="./assets/bento-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg?v=ea5d1701" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/bento-light.svg?v=f4fd3393" />
+    <img alt="João Henrique — Mobile Software Engineer II at Stone · Android, Kotlin Multiplatform & Compose Multiplatform" src="./assets/bento-dark.svg?v=ea5d1701" width="100%" />
   </picture>
 
   <br /><br />
